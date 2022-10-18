@@ -36,7 +36,7 @@ This guide explains how to set up the docker image on a network that uses a DICO
         `docker run -d \`
               `--mount type=volume,src=logs,dst=/usr/src/dicomweb-proxy/logs \`
               `--mount type=volume,src=data,dst=/usr/src/dicomweb-proxy/data \`
-              `--mount type=volume,src=certificates,dst=/usr/src/dicomweb-proxy/certs,readonly \`
+              `--mount type=volume,src=certs,dst=/usr/src/dicomweb-proxy/certs,readonly \`
               `--mount type=volume,src=config,dst=/usr/src/dicomweb-proxy/config,readonly \`
               `--name dicomwebproxy \`
               `--network host \`
