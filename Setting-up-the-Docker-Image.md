@@ -16,14 +16,14 @@ This guide explains how to set up the docker image on a network that uses a DICO
         `/etc/lib/docker/volumes/config/_data`
 
 4. Open the production.json file and edit as follows:
-        a) Edit the 'peers' value to contain the correct values for the DICOM DIMSE Server on the network. If it is the same machine, the IP can stay the same. Check the port is correct and set the AET to something meaningful for the server.
-        b) Check the transferSyntax used (default for vPop is JPEG Baseline: 1.2.840.10008.1.2.4.50 to save on data transfer)
-        c) Ensure verboseLogging is false
-        d) Set the websocketUrl to point to the vPop Websocket Server
-        e) Set the websocketToken to be the value generated for the token and added to the vPop Database - these must be identical as this forms part of the token security and it will fail if they're not the same.
-        f) Set up all three of the certificate paths. The certs volume is mounted relative to the current directory so it should be something like:
+        a) Edit the 'peers' value to contain the correct values for the DICOM DIMSE Server on the network. If it is the same machine, the IP can stay the same. Check the port is correct and set the AET to something meaningful for the server.  
+        b) Check the transferSyntax used (default for vPop is JPEG Baseline: 1.2.840.10008.1.2.4.50 to save on data transfer)  
+        c) Ensure verboseLogging is false  
+        d) Set the websocketUrl to point to the vPop Websocket Server  
+        e) Set the websocketToken to be the value generated for the token and added to the vPop Database - these must be identical as this forms part of the token security and it will fail if they're not the same.  
+        f) Set up all three of the certificate paths. The certs volume is mounted relative to the current directory so it should be something like:  
   
-        `/certs/certificate.pem` 
+            `./certs/certificate.pem`  
           
         NOTE: The vPop PACS server is set to secure mode, so dicomweb-proxy will reject the connection without secure mode and correct certificates.
 
