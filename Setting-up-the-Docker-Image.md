@@ -29,7 +29,7 @@ This guide explains how to set up the docker image on a network that uses a DICO
 
 5. Pull down the docker image for dicomweb-proxy:
 
-        `docker image pull registry.digitalocean.com/vpop-pacs/dicomwebproxy:latest`
+        `docker pull registry.digitalocean.com/vpop-pacs/dicomwebproxy:latest`
 
 6. Start the docker image:
 
